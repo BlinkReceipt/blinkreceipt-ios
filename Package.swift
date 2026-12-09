@@ -24,8 +24,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "\(frameworkName)Static",
-            url: "https://github.com/BlinkReceipt/blinkreceipt-ios/releases/download/1.77.0/BlinkReceiptStatic.xcframework-1.77.0.zip",
-            checksum: "d217a3c93fed97997881cc960c526c637fd717da910ef58fe87c236bbc1130b6"
+            url: "https://github.com/BlinkReceipt/blinkreceipt-ios/releases/download/1.77.1/BlinkReceiptStatic.xcframework-1.77.1.zip",
+            checksum: "113e98375cfae1c14701e4a9c80bb4c6ff8da8ed8d0f75d83a9aaf18dd36c255"
         )
     ]
 )

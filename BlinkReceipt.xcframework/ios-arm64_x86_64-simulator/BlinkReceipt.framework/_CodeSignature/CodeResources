@@ -122,7 +122,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		lqHr19LY4hmwC0tBZ0mkF/TibKk=
+		2IoMZ3QHY2JYlLScPYsqFqZpWTQ=
 		</data>
 		<key>LongReceipt.gif</key>
 		<data>
@@ -226,7 +226,7 @@
 		</data>
 		<key>Modules/BlinkReceipt.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		1uvg7knbVoWghBBAvhFxsOmbzt8=
+		9Tui5pjsBUFW4gi6MgU+LllgwyI=
 		</data>
 		<key>Modules/BlinkReceipt.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -246,7 +246,7 @@
 		</data>
 		<key>Modules/BlinkReceipt.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yHvbLnXGiN4J4isL+SIjs3RWzH4=
+		EOCxBaeJU2gCAEYcM9auElLkptk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1112,7 +1112,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3uvUs9q1XGTQxsR2zcvEBfvge8Xo1ATXp6tqDKJsYGw=
+			MRO7VGfT4x8NWnCUB1tGT6mMbiTXjZ3dVhCtekelP5Y=
 			</data>
 		</dict>
 		<key>Modules/BlinkReceipt.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -1147,7 +1147,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fff1h7nVE8X5z6+4/MLPtLkbLZ+s0L0iaBtFgygZLRA=
+			ZcFOaNHKn3rNlkbmjwOap+Gi8wWH1y8Wu3T03XOHwJw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

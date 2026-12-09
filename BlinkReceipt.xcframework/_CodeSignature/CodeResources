@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/BlinkReceipt.framework/BlinkReceipt</key>
 		<data>
-		KjwuPXrc/qT5raV662x+/vSQ3QA=
+		hif96UcGG8Ubvm22nvyR7+uZfKI=
 		</data>
 		<key>ios-arm64/BlinkReceipt.framework/ChipsView.nib</key>
 		<data>
@@ -126,7 +126,7 @@
 		</data>
 		<key>ios-arm64/BlinkReceipt.framework/Info.plist</key>
 		<data>
-		ENRkJpg7PKMWK572xPD6hxrPesI=
+		tZyJ7s54dwVa1YSc30/8cHz7lpE=
 		</data>
 		<key>ios-arm64/BlinkReceipt.framework/LongReceipt.gif</key>
 		<data>
@@ -725,7 +725,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/BlinkReceipt</key>
 		<data>
-		4jOnwiKw82FfdRgm7+Vc1H6zAvA=
+		oEnItMqLus4IYHx2vidzMGVkmuw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/ChipsView.nib</key>
 		<data>
@@ -829,7 +829,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/Info.plist</key>
 		<data>
-		lqHr19LY4hmwC0tBZ0mkF/TibKk=
+		2IoMZ3QHY2JYlLScPYsqFqZpWTQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/LongReceipt.gif</key>
 		<data>
@@ -993,7 +993,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/_CodeSignature/CodeResources</key>
 		<data>
-		J26NW/luuD5RNSADhtoWAZLX44A=
+		WVLyeuIKhvPYCh/SN9/2G9BPv8U=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/add_receipt_frame.png</key>
 		<data>
@@ -1481,11 +1481,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			KjwuPXrc/qT5raV662x+/vSQ3QA=
+			hif96UcGG8Ubvm22nvyR7+uZfKI=
 			</data>
 			<key>hash2</key>
 			<data>
-			Tm7AGin0L0oBu5t88Yk2HPMJGBBFpdBXTILkodmksgw=
+			Eehc3By8PjFZTQA20CzboECVknBNAFaO6T3JMv8VFBs=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkReceipt.framework/ChipsView.nib</key>
@@ -1767,11 +1767,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ENRkJpg7PKMWK572xPD6hxrPesI=
+			tZyJ7s54dwVa1YSc30/8cHz7lpE=
 			</data>
 			<key>hash2</key>
 			<data>
-			N5H+bV0NTVvLECi618bCVOl0mU1nUNpsxncA2RTLyTY=
+			7ZqsS3GDpsMTgG5pfCJ0uZbSlXX7poPSg3M7jb1uB4g=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkReceipt.framework/LongReceipt.gif</key>
@@ -3379,11 +3379,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4jOnwiKw82FfdRgm7+Vc1H6zAvA=
+			oEnItMqLus4IYHx2vidzMGVkmuw=
 			</data>
 			<key>hash2</key>
 			<data>
-			4kjeaSdmI8gmm1nMR5tl5Y+RDJDGuH/WidpIRlOGLJ0=
+			JnDLzYW4RWCQ7mBme33uQbBgan4FyzVSeErL/ZOYBiY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/ChipsView.nib</key>
@@ -3665,11 +3665,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			lqHr19LY4hmwC0tBZ0mkF/TibKk=
+			2IoMZ3QHY2JYlLScPYsqFqZpWTQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			w6YngUhW8ORZthOBcTf7SyLs8ermFAsoYawRFEHQrks=
+			mVRV93J0MVxnsmYkEyllTeEp7+OzW8fvtm1bLyaa6sQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/LongReceipt.gif</key>
@@ -4116,11 +4116,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			J26NW/luuD5RNSADhtoWAZLX44A=
+			WVLyeuIKhvPYCh/SN9/2G9BPv8U=
 			</data>
 			<key>hash2</key>
 			<data>
-			cssk10Glg4O3lsegnFLIbbZgBiLDrLo5UP1CYe2LsKE=
+			A2tDlB5jGcq4+ZjEbWSvQkfTrLNE9SJFy/1HfA2/lbk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkReceipt.framework/add_receipt_frame.png</key>

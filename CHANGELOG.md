@@ -1,3 +1,10 @@
+## 1.77.1
+### FIXED
+- Receipts whose subtotal and taxes add up to less than 0.10 no longer crash the receipt parser. In 1.77.0 such receipts failed to process.
+
+### CHANGED
+- This release includes parser v1.56.1.
+
 ## 1.77.0
 ### FIXED
 - A scan no longer blocks the main thread when it finishes. The receipt post read the device location through synchronous Core Location calls, and the user frames were JPEG-encoded and written to disk on the main queue, which with full-resolution `directScanReceiptImages` input could stall the app for seconds. Both now run on background queues; `didFinishScanning:` is delivered as before, without that work in front of it.
